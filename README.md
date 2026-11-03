@@ -1,64 +1,107 @@
-<p align="center">
-  <a href="https://github.com/FaresBoukraya">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=22d3ee&fontSize=54&height=90&width=602&text=Hello!%20I'm%20Fares" alt="Hello! I&#39;m Fares" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=655&height=44&lines=I%20build%20things%20for%20the%20web;Currently%20leveling%20up%20my%20skills%20every%20day" alt="Typing headlines" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:4a6f94&height=150&section=header&text=Fares%20Boukraya&fontColor=ffffff&fontSize=52&fontAlignY=50" alt="Fares Boukraya" width="100%" />
 
-### 🚀 About Me
+**Web Developer &nbsp;·&nbsp; Frontend &nbsp;·&nbsp; Open Source**<br />
+Building fast, clean, and user-friendly web experiences.
 
-Web developer who cares about performance, simple UX, and open source. Always building something.
+<a href="#about"><img src="https://img.shields.io/badge/About-0f172a?style=for-the-badge" alt="About" /></a>
+<a href="#focus"><img src="https://img.shields.io/badge/Focus-0f172a?style=for-the-badge" alt="Focus" /></a>
+<a href="#featured-project"><img src="https://img.shields.io/badge/Project-0f172a?style=for-the-badge" alt="Project" /></a>
+<a href="#technical-skills"><img src="https://img.shields.io/badge/Skills-0f172a?style=for-the-badge" alt="Skills" /></a>
+<a href="#github-statistics"><img src="https://img.shields.io/badge/Stats-0f172a?style=for-the-badge" alt="Stats" /></a>
+<a href="#contact"><img src="https://img.shields.io/badge/Contact-4a6f94?style=for-the-badge" alt="Contact" /></a>
+<br />
+<img src="https://img.shields.io/badge/Status-Open%20to%20collaboration-4a6f94?style=flat-square&labelColor=0f172a" alt="Status" />
+<img src="https://img.shields.io/github/followers/FaresBoukraya?style=flat-square&label=Followers&labelColor=0f172a&color=4a6f94" alt="Followers" />
+<img src="https://komarev.com/ghpvc/?username=FaresBoukraya&label=Profile%20Views&labelColor=0f172a&color=4a6f94&style=flat-square" alt="Profile views" />
 
-🔭 &nbsp;I'm currently working on **Tech It More, a gaming and tech product catalog website**  
-🌱 &nbsp;I'm currently learning **Modern web development and open source workflows**  
-👯 &nbsp;I'm looking to collaborate on **frontend and UI improvements for catalog and e-commerce sites**  
-💬 &nbsp;Ask me about **HTML/CSS, JavaScript, and GitHub workflows**  
-😄 &nbsp;Pronouns: **He/Him**  
-⚡ &nbsp;Fun fact: **I'm a gamer who ended up building a gaming catalog site**
+</div>
 
-### 🛠️ Tech Stack
+## About
 
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
+I'm a web developer who cares about performance, simple UX, and open source. I enjoy turning ideas into well-structured, maintainable products and I'm always building something new.
 
-### 🔗 Connect With Me
+My day-to-day work centers on frontend development, with working knowledge of backend languages and databases that lets me understand a project end to end.
 
-<p align="left">
-  <a href="mailto:faresboukraya10@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+## Focus
 
-### 📊 GitHub Stats
+| | |
+| :--- | :--- |
+| **Building** | Tech It More, a gaming and tech product catalog website |
+| **Learning** | Modern web development and open source workflows |
+| **Collaborating on** | Frontend and UI improvements for catalog and e-commerce sites |
+| **Ask me about** | HTML/CSS, JavaScript, and GitHub workflows |
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=FaresBoukraya&show_icons=true&theme=tokyonight&title_color=22d3ee&icon_color=22d3ee&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=FaresBoukraya&layout=compact&theme=tokyonight&title_color=22d3ee&icon_color=22d3ee&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
-</p>
+## Featured Project
 
-### 📈 Contribution Graph
+### Tech It More
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=FaresBoukraya&bg_color=00000000&color=22d3ee&line=22d3ee&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
+A gaming and tech product catalog website built with a focus on fast loading, clear navigation, and a clean browsing experience.
 
-### 💭 Dev Quote
+- Structured product catalog with an emphasis on usability
+- Responsive layout designed for desktop and mobile
+- Built with HTML, CSS, and JavaScript
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
-</p>
+<!-- Add your live site and repository links here, for example:
+[Live Site](https://your-site-url) · [Repository](https://github.com/FaresBoukraya/your-repo)
+-->
 
----
-<p align="center"><i>⭐️ From <a href="https://github.com/FaresBoukraya">FaresBoukraya</a></i></p>
+## Technical Skills
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,java,python,php,dotnet,mysql,git,github,vscode&perline=11" alt="Skills" />
+
+</div>
+
+<br />
+
+| Area | Technologies |
+| :--- | :--- |
+| **Frontend** | HTML5, CSS3, JavaScript |
+| **Languages** | Java, Python, PHP, C# (.NET), SQL |
+| **Databases** | MySQL |
+| **Tools and Workflow** | Git, GitHub, VS Code |
+
+## GitHub Statistics
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-five-sigma-99.vercel.app/api?username=FaresBoukraya&show_icons=true&theme=tokyonight&title_color=8fb3d9&icon_color=8fb3d9&hide_border=true&bg_color=00000000&count_private=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-five-sigma-99.vercel.app/api?username=FaresBoukraya&show_icons=true&title_color=4a6f94&icon_color=4a6f94&text_color=334155&hide_border=true&bg_color=00000000&count_private=true" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=FaresBoukraya&show_icons=true&theme=tokyonight&title_color=8fb3d9&icon_color=8fb3d9&hide_border=true&bg_color=00000000&count_private=true" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=FaresBoukraya&layout=compact&theme=tokyonight&title_color=8fb3d9&hide_border=true&bg_color=00000000&langs_count=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=FaresBoukraya&layout=compact&title_color=4a6f94&text_color=334155&hide_border=true&bg_color=00000000&langs_count=8" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=FaresBoukraya&layout=compact&theme=tokyonight&title_color=8fb3d9&hide_border=true&bg_color=00000000&langs_count=8" alt="Top languages" />
+</picture>
+
+</div>
+
+## Contribution Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=FaresBoukraya&bg_color=00000000&color=8fb3d9&line=8fb3d9&point=c9d1d9&area=true&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=FaresBoukraya&bg_color=00000000&color=334155&line=4a6f94&point=0f172a&area=true&hide_border=true" />
+  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=FaresBoukraya&bg_color=00000000&color=8fb3d9&line=8fb3d9&point=c9d1d9&area=true&hide_border=true" alt="Contribution graph" />
+</picture>
+
+</div>
+
+## Contact
+
+Interested in collaborating or have a question? Reach out.
+
+<div align="center">
+
+<a href="mailto:faresboukraya10@gmail.com"><img src="https://img.shields.io/badge/Email-faresboukraya10%40gmail.com-4a6f94?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/FaresBoukraya"><img src="https://img.shields.io/badge/GitHub-FaresBoukraya-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:4a6f94&height=100&section=footer" width="100%" alt="" />
