@@ -12,8 +12,7 @@ Building fast, clean, and user-friendly web experiences.
 <a href="#github-statistics"><img src="https://img.shields.io/badge/Stats-0f172a?style=for-the-badge" alt="Stats" /></a>
 <a href="#contact"><img src="https://img.shields.io/badge/Contact-4a6f94?style=for-the-badge" alt="Contact" /></a>
 <br />
-<img src="https://img.shields.io/badge/Status-Open%20to%20collaboration-4a6f94?style=flat-square&labelColor=0f172a" alt="Status" />
-<img src="https://img.shields.io/github/followers/FaresBoukraya?style=flat-square&label=Followers&labelColor=0f172a&color=4a6f94" alt="Followers" />
+
 
 
 </div>
